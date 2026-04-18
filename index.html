@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Football Center - Home</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAVIGATION BAR -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">Football<span>Center</span></div>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="leagues.html">Leagues</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="table.html">Tables</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+  <!-- ===== END NAVIGATION BAR ===== -->
+
+
+ <!-- ===== STACKED CARDS SLIDER ===== -->
+<section class="stack-slider">
+  <div class="stack-container" id="stackContainer">
+
+    <div class="stack-card" id="card0">
+      <img src="images/1.jpg" alt="Football stadium packed with fans" />
+      <div class="stack-caption">
+        <h1>Welcome to Football Center</h1>
+        <p>Explore Europe's Top 5 Leagues</p>
+      </div>
+    </div>
+
+    <div class="stack-card" id="card1">
+      <img src="images/2.jpg" alt="Players competing on the football pitch" />
+      <div class="stack-caption">
+        <h1>Promotion and Relegation</h1>
+        <p>Understanding how leagues work</p>
+      </div>
+    </div>
+
+    <div class="stack-card" id="card2">
+      <img src="images/3.jpg" alt="Champions League trophy under spotlight" />
+      <div class="stack-caption">
+        <h1>Road to Champions League</h1>
+        <p>The ultimate prize in club football</p>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="stack-controls">
+    <button class="stack-btn" onclick="stackPrev()">&#8592; Prev</button>
+    <div class="stack-dots">
+      <span class="stack-dot active" onclick="stackGoto(0)"></span>
+      <span class="stack-dot" onclick="stackGoto(1)"></span>
+      <span class="stack-dot" onclick="stackGoto(2)"></span>
+    </div>
+    <button class="stack-btn" onclick="stackNext()">Next &#8594;</button>
+  </div>
+
+</section>
+<!-- ===== END STACKED CARDS SLIDER ===== -->
+
+
+<!-- ===== LEAGUES OVERVIEW ===== -->
+<section class="page-wrapper leagues-overview">
+  <h2 class="section-title">The Top 5 Leagues</h2>
+  <div class="league-cards">
+
+    <div class="league-card">
+      <img src="images/4.jpg" alt="English Premier League stadium" />
+      <h3>Premier League</h3>
+      <p>England's top division. 20 clubs compete from August to May.</p>
+      <a href="leagues.html">Learn More</a>
+    </div>
+
+    <div class="league-card">
+      <img src="images/5.jpg" alt="La Liga match in Spain" />
+      <h3>La Liga</h3>
+      <p>Spain's premier football league, home to world-class clubs.</p>
+      <a href="leagues.html">Learn More</a>
+    </div>
+
+    <div class="league-card">
+      <img src="images/6.jpg" alt="Bundesliga match in Germany" />
+      <h3>Bundesliga</h3>
+      <p>Germany's top flight, known for passionate fan culture.</p>
+      <a href="leagues.html">Learn More</a>
+    </div>
+
+    <div class="league-card">
+      <img src="images/7.jpg" alt="Serie A match in Italy" />
+      <h3>Serie A</h3>
+      <p>Italy's football league with a rich history of tactical play.</p>
+      <a href="leagues.html">Learn More</a>
+    </div>
+
+    <div class="league-card">
+      <img src="images/8.jpg" alt="Ligue 1 match in France" />
+      <h3>Ligue 1</h3>
+      <p>France's top division, producing world-class talent.</p>
+      <a href="leagues.html">Learn More</a>
+    </div>
+
+  </div>
+</section>
+<!-- ===== END LEAGUES OVERVIEW ===== -->
+
+
+<!-- ===== HOW LEAGUES WORK ===== -->
+<section class="page-wrapper info-section">
+  <h2 class="section-title">How Football Leagues Work</h2>
+
+  <div class="info-grid">
+
+    <div class="info-box">
+      <img src="images/9.jpg" alt="Teams celebrating promotion to higher league" />
+      <h3>Promotion</h3>
+      <p>
+        At the end of every season, the top teams from a lower division
+        move up to the higher division. This is called <strong>promotion</strong>.
+        For example, the top 2 teams from the Championship automatically
+        go up to the Premier League. A 3rd team can also go up through
+        the playoffs.
+      </p>
+    </div>
+
+    <div class="info-box">
+      <img src="images/10.jpg" alt="Relegated team leaving the pitch" />
+      <h3>Relegation</h3>
+      <p>
+        The bottom 3 teams in each league are <strong>relegated</strong> —
+        meaning they drop down to the league below. It is one of the most
+        dramatic events in football. Teams fight hard every season to avoid
+        finishing in the relegation zone at the bottom of the table.
+      </p>
+    </div>
+
+    <div class="info-box">
+      <img src="images/11.jpg" alt="UEFA Champions League match at night" />
+      <h3>Champions League (UCL)</h3>
+      <p>
+        The <strong>UEFA Champions League</strong> is Europe's biggest club
+        competition. Teams that finish in the top positions of their league
+        qualify for it. For example, the top 4 in the Premier League earn
+        a spot. It is the dream of every club to compete and win the UCL.
+      </p>
+    </div>
+
+  </div>
+</section>
+<!-- ===== END HOW LEAGUES WORK ===== -->
+
+
+<!-- ===== LEAGUE DETAILS TABLE ===== -->
+<section class="page-wrapper table-section">
+  <h2 class="section-title">League Quick Facts</h2>
+
+  <table class="league-table">
+    <thead>
+      <tr>
+        <th>League</th>
+        <th>Country</th>
+        <th>Teams</th>
+        <th>UCL Spots</th>
+        <th>Relegated</th>
+        <th>Season</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Premier League</strong></td>
+        <td>England</td>
+        <td>20</td>
+        <td>4</td>
+        <td>3</td>
+        <td>Aug - May</td>
+      </tr>
+      <tr class="alt-row">
+        <td><strong>La Liga</strong></td>
+        <td>Spain</td>
+        <td>20</td>
+        <td>4</td>
+        <td>3</td>
+        <td>Aug - May</td>
+      </tr>
+      <tr>
+        <td><strong>Bundesliga</strong></td>
+        <td>Germany</td>
+        <td>18</td>
+        <td>4</td>
+        <td>2 + 1 playoff</td>
+        <td>Aug - May</td>
+      </tr>
+      <tr class="alt-row">
+        <td><strong>Serie A</strong></td>
+        <td>Italy</td>
+        <td>20</td>
+        <td>4</td>
+        <td>3</td>
+        <td>Aug - May</td>
+      </tr>
+      <tr>
+        <td><strong>Ligue 1</strong></td>
+        <td>France</td>
+        <td>18</td>
+        <td>3</td>
+        <td>3</td>
+        <td>Aug - May</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+<!-- ===== END TABLE ===== -->
+
+
+<!-- ===== EXTERNAL LINKS ===== -->
+<section class="page-wrapper links-section">
+  <h2 class="section-title">Useful Football Links</h2>
+  <div class="ext-links">
+    <a href="https://www.premierleague.com" target="_blank">
+      Official Premier League Site
+    </a>
+    <a href="https://www.laliga.com" target="_blank">
+      Official La Liga Site
+    </a>
+    <a href="https://www.bundesliga.com" target="_blank">
+      Official Bundesliga Site
+    </a>
+    <a href="https://www.legaseriea.it/en" target="_blank">
+      Official Serie A Site
+    </a>
+    <a href="https://www.ligue1.com" target="_blank">
+      Official Ligue 1 Site
+    </a>
+    <a href="https://www.uefa.com/uefachampionsleague" target="_blank">
+      UEFA Champions League
+    </a>
+  </div>
+</section>
+<!-- ===== END EXTERNAL LINKS ===== -->
+
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-col">
+        <h4>Football Center</h4>
+        <p>Your guide to Europe's top 5 football leagues — EPL, La Liga, Bundesliga, Serie A, and Ligue 1.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <a href="index.html">Home</a>
+        <a href="leagues.html">Leagues</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="table.html">Tables</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <p>404 Football Place<br>Manchester, UK</p>
+        <a href="mailto:info@footballcenter.com">info@footballcenter.com</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2026 FootballCenter &nbsp;|&nbsp;
+      <a href="#">Privacy Policy</a> &nbsp;|&nbsp;
+      <a href="#">Terms of Use</a>
+    </div>
+  </footer>
+  <!-- ===== END FOOTER ===== -->
+
+  <script src="js/main.js"></script>
+</body>
+</html>
+
